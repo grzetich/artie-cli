@@ -10,8 +10,8 @@ artie measures and reports. It does not convert, clean, or modify your documenta
 
 ```bash
 # No install required
-uvx artie-cli check ./openapi.yaml
-uvx artie-cli check https://api.example.com/openapi.yaml
+uvx --from artie-cli artie check ./openapi.yaml
+uvx --from artie-cli artie check https://api.example.com/openapi.yaml
 
 # Install with pipx
 pipx install artie-cli
